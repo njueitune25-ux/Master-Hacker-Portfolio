@@ -1,0 +1,65 @@
+/* Reset default browser margins */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: monospace; /* A classic terminal look */
+    background-color: #0a0a0a;
+    color: #00ff00;
+    line-height: 1.6;
+}
+
+/* FLEXBOX: Aligning the navigation bar */
+header {
+    background-color: #111;
+    padding: 1rem 2rem;
+    border-bottom: 1px solid #00ff00;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between; /* Pushes H1 to left, UL to right */
+    align-items: center; /* Vertically centers them */
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px; /* Space between links */
+}
+
+nav a {
+    color: #00ff00;
+    text-decoration: none;
+}
+
+/* Structuring the Main Content */
+main {
+    max-width: 800px;
+    margin: 40px auto; /* Centers the content block on the screen */
+    padding: 0 20px;
+}
+
+section {
+    margin-bottom: 40px;
+    padding: 20px;
+    border: 1px dashed #333;
+}
+
+h2 {
+    margin-bottom: 15px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 5px;
+}
+
+/* Footer styling */
+footer {
+    text-align: center;
+    margin-top: 50px;
+    padding: 20px;
+    font-size: 0.8rem;
+    color: #555;
+}
