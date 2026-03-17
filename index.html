@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Initiative Zero | Target 01</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <header class="primary-header">
+        <nav class="navbar">
+            <h1 class="logo">INITIATIVE_ZERO</h1>
+            <ul class="nav-links">
+                <li><a href="#recon">Recon</a></li>
+                <li><a href="#targets">Targets</a></li>
+                <li><a href="#admin">Admin</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        
+        <section id="admin" class="card">
+            <h2>Admin Portal</h2>
+            <p>Enter credentials to access the mainframe.</p>
+            
+            <form id="login-form">
+                <div class="input-group">
+                    <label for="username">Username:</label>
+                    <input type="text" id="username" name="username" required>
+                </div>
+                
+                <div class="input-group">
+                    <label for="password">Password:</label>
+                    <input type="password" id="password" name="password" required>
+                </div>
+                
+                <button type="submit" id="submit-btn">Authenticate</button>
+            </form>
+            
+            <div id="login-message"></div>
+        </section>
+
+    </main>
+
+    <footer class="primary-footer">
+        <p>&copy; 2026 Master Hacker Protocol. Logging all keystrokes.</p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
